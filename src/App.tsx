@@ -383,7 +383,14 @@ export default function App() {
               <p className="text-[#161922] font-semibold mb-2">{t.footer.chamberHeading}</p>
               <p>{t.footer.address1}</p>
               <p>{t.footer.address2}</p>
-              <p className="pt-1 font-mono text-[#8F5F11] font-medium">{PRACTICE_CONTACT.website}</p>
+              <p className="pt-1 font-mono text-[#8F5F11] font-medium">
+                <a
+                  href={`https://${PRACTICE_CONTACT.website}`}
+                  className="hover:underline"
+                >
+                  {PRACTICE_CONTACT.website}
+                </a>
+              </p>
             </div>
 
             <div className="md:col-span-3 space-y-2 text-xs text-[#4A5262]">

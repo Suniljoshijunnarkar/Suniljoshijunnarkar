@@ -103,7 +103,7 @@ export const PRACTICE_CONTACT = {
   shortBrand: 'Pt. Sunil Joshi Junnarkar',
   addressLine1: '45, Choursiya Colony, Gudha, Kampu',
   addressLine2: 'Lashkar, Gwalior, Madhya Pradesh',
-  website: 'acharyasuniljjoshi.online',
+  website: 'acharyasuniljoshijunnarkar.in',
   // Replace with the practice's official 12-digit WhatsApp number (country code + number, no + or spaces)
   whatsappNumber: '919826000000',
   mottoHindi: 'सही मार्गदर्शन, सही समय पर लिया गया निर्णय ही जीवन बदल सकता है।',
