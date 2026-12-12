@@ -1,0 +1,6 @@
+{
+  "name": "Surya Jyotish",
+  "description": "Classical Indian Vedic astrology consultations, Parashari Janam Kundli analysis, live Drik Panchang, and Muhurta guidance from Varanasi and Bengaluru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
