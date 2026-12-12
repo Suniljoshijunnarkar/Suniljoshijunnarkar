@@ -104,8 +104,8 @@ export const PRACTICE_CONTACT = {
   addressLine1: '45, Choursiya Colony, Gudha, Kampu',
   addressLine2: 'Lashkar, Gwalior, Madhya Pradesh',
   website: 'acharyasuniljoshijunnarkar.in',
-  // Replace with the practice's official 12-digit WhatsApp number (country code + number, no + or spaces)
-  whatsappNumber: '919826000000',
+  whatsappNumber: '919232154621',
+  phoneDisplay: '+91 92321 54621',
   mottoHindi: 'सही मार्गदर्शन, सही समय पर लिया गया निर्णय ही जीवन बदल सकता है।',
   mottoEnglish: 'Right guidance and a decision taken at the right time can transform life.',
 };

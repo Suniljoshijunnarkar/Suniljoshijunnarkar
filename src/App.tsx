@@ -383,7 +383,15 @@ export default function App() {
               <p className="text-[#161922] font-semibold mb-2">{t.footer.chamberHeading}</p>
               <p>{t.footer.address1}</p>
               <p>{t.footer.address2}</p>
-              <p className="pt-1 font-mono text-[#8F5F11] font-medium">
+              <p className="pt-1 font-mono text-[#161922] font-medium">
+                <a
+                  href={`tel:+${PRACTICE_CONTACT.whatsappNumber}`}
+                  className="hover:text-[#8F5F11] transition-colors"
+                >
+                  {PRACTICE_CONTACT.phoneDisplay}
+                </a>
+              </p>
+              <p className="font-mono text-[#8F5F11] font-medium">
                 <a
                   href={`https://${PRACTICE_CONTACT.website}`}
                   className="hover:underline"
